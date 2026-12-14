@@ -36,11 +36,11 @@
 
 Со ова визуелно означување корисникот може полесно да го препознае статусот на секој испит
 
-<img src="screenshots/01_homeScreen.png" width="350">
+<img src="screenshots/01_homeScreen.png" width="250">
 
-<img src="screenshots/02_homeScreen.png" width="350">
+<img src="screenshots/02_homeScreen.png" width="250">
 
-<img src="screenshots/03_homeScreen.png" width="350">
+<img src="screenshots/03_homeScreen.png" width="250">
 
 ### 2. Детали за испит
 
